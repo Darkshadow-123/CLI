@@ -1,0 +1,323 @@
+[
+  {
+    "timestamp": "2026-01-20T14:49:15.329Z",
+    "request": {
+      "method": "GET",
+      "url": "https://api.github.com/users/octocat",
+      "body": null
+    },
+    "result": {
+      "statusCode": 200,
+      "responseTime": 867,
+      "body": {
+        "login": "octocat",
+        "id": 583231,
+        "node_id": "MDQ6VXNlcjU4MzIzMQ==",
+        "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/octocat",
+        "html_url": "https://github.com/octocat",
+        "followers_url": "https://api.github.com/users/octocat/followers",
+        "following_url": "https://api.github.com/users/octocat/following{/other_user}",
+        "gists_url": "https://api.github.com/users/octocat/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/octocat/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/octocat/subscriptions",
+        "organizations_url": "https://api.github.com/users/octocat/orgs",
+        "repos_url": "https://api.github.com/users/octocat/repos",
+        "events_url": "https://api.github.com/users/octocat/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/octocat/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false,
+        "name": "The Octocat",
+        "company": "@github",
+        "blog": "https://github.blog",
+        "location": "San Francisco",
+        "email": null,
+        "hireable": null,
+        "bio": null,
+        "twitter_username": null,
+        "public_repos": 8,
+        "public_gists": 8,
+        "followers": 21572,
+        "following": 9,
+        "created_at": "2011-01-25T18:44:36Z",
+        "updated_at": "2025-12-22T12:24:29Z"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T14:58:28.641Z",
+    "request": {
+      "method": "GET",
+      "url": "https://api.restful-api.dev/objects",
+      "body": null
+    },
+    "result": {
+      "statusCode": 200,
+      "responseTime": 1907,
+      "body": [
+        {
+          "id": "1",
+          "name": "Google Pixel 6 Pro",
+          "data": {
+            "color": "Cloudy White",
+            "capacity": "128 GB"
+          }
+        },
+        {
+          "id": "2",
+          "name": "Apple iPhone 12 Mini, 256GB, Blue",
+          "data": null
+        },
+        {
+          "id": "3",
+          "name": "Apple iPhone 12 Pro Max",
+          "data": {
+            "color": "Cloudy White",
+            "capacity GB": 512
+          }
+        },
+        {
+          "id": "4",
+          "name": "Apple iPhone 11, 64GB",
+          "data": {
+            "price": 389.99,
+            "color": "Purple"
+          }
+        },
+        {
+          "id": "5",
+          "name": "Samsung Galaxy Z Fold2",
+          "data": {
+            "price": 689.99,
+            "color": "Brown"
+          }
+        },
+        {
+          "id": "6",
+          "name": "Apple AirPods",
+          "data": {
+            "generation": "3rd",
+            "price": 120
+          }
+        },
+        {
+          "id": "7",
+          "name": "Apple MacBook Pro 16",
+          "data": {
+            "year": 2019,
+            "price": 1849.99,
+            "CPU model": "Intel Core i9",
+            "Hard disk size": "1 TB"
+          }
+        },
+        {
+          "id": "8",
+          "name": "Apple Watch Series 8",
+          "data": {
+            "Strap Colour": "Elderberry",
+            "Case Size": "41mm"
+          }
+        },
+        {
+          "id": "9",
+          "name": "Beats Studio3 Wireless",
+          "data": {
+            "Color": "Red",
+            "Description": "High-performance wireless noise cancelling headphones"
+          }
+        },
+        {
+          "id": "10",
+          "name": "Apple iPad Mini 5th Gen",
+          "data": {
+            "Capacity": "64 GB",
+            "Screen size": 7.9
+          }
+        },
+        {
+          "id": "11",
+          "name": "Apple iPad Mini 5th Gen",
+          "data": {
+            "Capacity": "254 GB",
+            "Screen size": 7.9
+          }
+        },
+        {
+          "id": "12",
+          "name": "Apple iPad Air",
+          "data": {
+            "Generation": "4th",
+            "Price": "419.99",
+            "Capacity": "64 GB"
+          }
+        },
+        {
+          "id": "13",
+          "name": "Apple iPad Air",
+          "data": {
+            "Generation": "4th",
+            "Price": "519.99",
+            "Capacity": "256 GB"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-01-20T14:59:13.820Z",
+    "request": {
+      "method": "POST",
+      "url": "https://example.com/api/login",
+      "body": "{email:test@test.com,password:1234}"
+    },
+    "result": {
+      "statusCode": 405,
+      "responseTime": 924,
+      "body": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.<p><a href=\"https://iana.org/domains/example\">Learn more</a></div></body></html>"
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:00:22.276Z",
+    "request": {
+      "method": "POST",
+      "url": "https://example.com/api/login",
+      "body": "{email:test@test.com,password:1234}"
+    },
+    "result": {
+      "statusCode": 405,
+      "responseTime": 1303,
+      "body": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.<p><a href=\"https://iana.org/domains/example\">Learn more</a></div></body></html>"
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:07:15.331Z",
+    "request": {
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "body": null
+    },
+    "result": {
+      "statusCode": 201,
+      "responseTime": 1626,
+      "body": {
+        "id": 101
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:07:40.750Z",
+    "request": {
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "body": null
+    },
+    "result": {
+      "statusCode": 201,
+      "responseTime": 2104,
+      "body": {
+        "id": 101
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:09:26.398Z",
+    "request": {
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "body": "{title:Test Post,body:Hello from CLI,userId:1}"
+    },
+    "result": {
+      "statusCode": 500,
+      "responseTime": 989,
+      "body": "SyntaxError: Unexpected token t in JSON at position 1\n    at JSON.parse (<anonymous>)\n    at parse (/app/node_modules/body-parser/lib/types/json.js:89:19)\n    at /app/node_modules/body-parser/lib/read.js:121:18\n    at invokeCallback (/app/node_modules/body-parser/node_modules/raw-body/index.js:224:16)\n    at done (/app/node_modules/body-parser/node_modules/raw-body/index.js:213:7)\n    at IncomingMessage.onEnd (/app/node_modules/body-parser/node_modules/raw-body/index.js:273:7)\n    at IncomingMessage.emit (node:events:525:35)\n    at endReadableNT (node:internal/streams/readable:1358:12)\n    at processTicksAndRejections (node:internal/process/task_queues:83:21)"
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:10:14.592Z",
+    "request": {
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "body": "{title:Test Post,body:Hello from CLI,userId:1}"
+    },
+    "result": {
+      "statusCode": 500,
+      "responseTime": 707,
+      "body": "SyntaxError: Unexpected token t in JSON at position 1\n    at JSON.parse (<anonymous>)\n    at parse (/app/node_modules/body-parser/lib/types/json.js:89:19)\n    at /app/node_modules/body-parser/lib/read.js:121:18\n    at invokeCallback (/app/node_modules/body-parser/node_modules/raw-body/index.js:224:16)\n    at done (/app/node_modules/body-parser/node_modules/raw-body/index.js:213:7)\n    at IncomingMessage.onEnd (/app/node_modules/body-parser/node_modules/raw-body/index.js:273:7)\n    at IncomingMessage.emit (node:events:525:35)\n    at endReadableNT (node:internal/streams/readable:1358:12)\n    at processTicksAndRejections (node:internal/process/task_queues:83:21)"
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:11:49.410Z",
+    "request": {
+      "method": "POST",
+      "url": "https://reqres.in/api/users",
+      "body": "{name:Rishi,job:Intern}"
+    },
+    "result": {
+      "statusCode": 403,
+      "responseTime": 464,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width <= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c0f81aa2ea7a738',cH: '2cj93C7qPRB0FPyDkNGzoHTQPolIWm2ToqPkCUlpsCE-1768921908-1.2.1.1-XwdkkG6FIF4k_aWOwmOy65I8Tx3sfiYyUy1Oep_YRHPakemzkfUa4BR3HYbqxDXc',cUPMDTk:\"\\/api\\/users?__cf_chl_tk=kd1fHzxJpEyFMckf359FExCGODzLio9qJci9Gr5Kdbw-1768921908-1.0.1.1-wWP.MpsTzobuX8WaVgrTZ84nQHSeRT9buSuoXmBG6i4\",cFPWv: 'b',cITimeS: '1768921908',cTplC:0,cTplV:5,cTplB: '0',fa:\"\\/api\\/users?__cf_chl_f_tk=kd1fHzxJpEyFMckf359FExCGODzLio9qJci9Gr5Kdbw-1768921908-1.0.1.1-wWP.MpsTzobuX8WaVgrTZ84nQHSeRT9buSuoXmBG6i4\",md: 'tsP8ZvEwzMROokCCvSeXbIE2bvwA0iIAYaT0HP8ypEw-1768921908-1.2.1.1-6LwQ5W1p6wxA_6PCsETVCxm4LG5UkGRcwcU1ZXjGyO6ALsAND3nrtKlREywuHZVlVYXoXTkMAWbekrlUJPOlcEMQT2a_DdV.kBJfsuTuQhC57WYMcMyo_WDF1yAqMmO_uU2C7ypnzz6VTEcmSttgvvOu9gicN3HL5plZ2wUW.nHpnZVq4DuGvYFttHkugVajKjgSv3cnxAO1SEJtNnsYdoWoRnMC_l97QJXxFzX6_7ZnIYtwgllNK6xtiLutrghKs9pEsebZs9Tn4k_SGcRKe7DlhomnTFT1NI06y9hKv3A4AmFKGz6k5.K.rfFyVWtn0t3Bp6.DvzUaJWdP2MutmjDx1gQLEAdFJOwEYBjhQl0LgX1nlgmsP8IgfW9MzJ.tQJ7OkiKAivfJ3TbebGxUmpAKckSraQAKpOmLBGT7TVDyIXEP6spJlVd9yunqR7.RJefKF9P54OXW3wS5KhlpA3rKoUyAB5tfZTZbC8bYp8dsZykh6eCgiANmK29elt1psFiUWXHqxws70aUJfQo.n694guk5BqtMUUYf_1spyRyf6vjzkID2f62L6c4w9DXZmmc8GeraAi7dvjLoLd2YsGlcS7dj1_tDS_zGXuy5JV2olsO2PJuEAvsfizGn2Hyb5oNyd_69xlbuzVD5eEQ9NNktErtazL4Dd32S5A3sfkawFDhUvgfBkH9dSVznEtZOwAF6kutoHRgYsbMPItzGf9xiZBcP2AGnSdgb5IVBkxnPMbJU2ll7JUFZjm9P4CzRBQeXvkAYd1p3gsuZJ4y0mJjnPiGx8uAKdUcf6msVy0QHQzFB3KsFNwCvjqt8jYsNM_XA0TkMnJgz986dtmJe2yhezPa9WxgL_KP6BwAWoyvEkSewzNngPJwOq.pRblWQieHKzDgov42UyrmMnT79Lw',mdrd: 'oRujGcc9.RBIiO.cpjz8DyMD4Jt5WHxWU2U9g24OEmM-1768921908-1.2.1.1-RB7hsdy_ejye.F5XP5bAl0OTP7yYMix0x4hwSKnBh8_sERbU3YloHmM.ZeDykWgENBNyzufgsuUf1uFm.YciuqNPmwR_DmWZRtJzMeN5TrSscvyULtN4UqGYvvHqFmh.2vfsJkXnfLR3KlI6vcnkp4gXp6zmaLfe59bFo7xwJfGA0eYQ7eMJnIZOzjsbUPb9Ntol3MIADnu1HU.0kHV0iWOEM.oveo6GO4jTJ2jVhgM2SGSlTOLGlX3tMT2R_k3jvk9KIFOz9xBCMiDtubtffedD_bi9HgU_LmvvnTiVA8siRN0UXnH4zjbLaOr3DWqpE.YXylz.ZuIXlTmYqIFW8PdGTDpklBtvASegBMRyOylmp0IzB_szdLBWqqQiMJcuFrth2E3Gse7QTgcivrxRWmRywkVe3Y0wwQMuZ.kESm9M6MFhWvpBQ_PcRmJGowR61vPtrCy3iGVlhwqQvp6925PUyOhhKi0femxMsnN7lZFhbQ_19ydO3ozFX2ShMF4jGtdcmOEK15fw6B7BVorDP.th80yB0fVQdqwVOhX16eH2PfZVghB11aNjEWXLQufbf9E9T8YczUpEc4_qrZyzIaWwRekM2opK.pC6868uHWnfAQTzCo3yYvUehKpF8hivrX1pQFBAavaiXZb81AWSmfoskFi6CZogFgDr_Q3wOS_zNMnBXJ8Y35vmOj588qyNKBZy.Yum3DbMijcSK2geIMbR15.ux1QjQ.465ki4ZBT_5nkFz_a7q5yXKbXBU_zsBkw0InjvSxUKoMBNE_yejT6ArOQkZUHSMtEKB7jgPw_pvddhfUpuRnS5853sOYtzDocDDfnT00EMelnMBDYCeVd1CtlCeuoWAfbBqKjvwZsL5HfuQCkimHU9jd3U4af859eb6.mU_vC27WhDKg1Vpakhhe5lGMHQ8gG7RIQywOsxIn26pB5KAeWevH8xoURe77D.lm1RK2DTNIRUK7uxwkYYapPCLCfu8ZKD6_HirFf_vsy78O_bZToJq5ti3XOlD7ji1UXeYvXkaVgUVHWTzgkfAAgbuSWDSnc3xO_0OTrd1iSpgdLswjF8p8H5tmv1EGzxu2.4o_3mNnXhOh4yQ.NIopSpuEyONKILkgLNEnflKkvbMWDUqttvhuTPwecKvH9.RHSUKa45jF5P.38GzLAF8sGAP74OECxaKLkGyvwDXQUyPbyxRQ1.oV333f3NjRrtyvb0cogu9pSNcWMfTQ_WdR4lz95y5DFXebajt3EG2NjuEXWH1BwaO3toHU4qjTBuVEgMdRdR2OM7v9Y.do6UJe1mkWQrDQdUu0QiHfpNu0N30MlwpcoaDgBKrMFyKiAGDfbwSe5bm.H9AsFQldil7M52w8kNF9J_.JQBKR_dvGYeyCYcQSYj3tpj_f.G36CNEfXi5LUqp1Kg5z9SbmkJD4a0f80n8mS4.tYq4pUXZfQZUbrwAOcHdCld0ITcSFeC6_PtX.4a95bsqGUrbav8hWdbSldSZMoP8O24JiQ1rc7aUhQzzvh9oqiMTjV1lTXH2qG9On01gW9Z_HYzERtJmvzUQ6bH_83jfyTD7dyV1xNkERLN4BHf7.QAOESA3nywLMujU.TcnW5qgtYxHD9XfAWeFPhxlmd_QWeNPKV9NFHKQdZwsKGsQusK68m1CURlIn5lm6ozS6D4Rn1fqIJUp9Vi5K.nemgoO8KhpwxWENjiON6p0sm2gzQ4oZQlppxZh7mugEGY.UYJi.jgAiULNkAm2tN_OhvfLCt3kIX7DCeWWpuyTk8JT7bTzLBMHsbI_tWuCOrUqpC8sgLDi0AkXNkH4dR2SXtD94yBDBjNOlmJZIXHahwl0mG6UzQGrrVslmpLslnQYLaJxQhoVbbqV_Wm1bO.rzh49PFMBjrI3oUizgu_UjhOiSpbklmDmokFANDs8QyIkDzd3wFSurv2AdeO.rXkymOMT_jP_k4brgD0tXV4NSaUPwbVB1gymhwKW109UEZmyUYGQzeZD4SXp5JxqDdQm_Rwbiuw7IUyuHXk0A4qdk2XZ40udFmix5BcT9djYC9BodWb7xbSASO9ok1BdCP4GWGD8ChWbf8b.jjv2TCVKlh27Z85IbmA19YUrQLG8uNVxosCavV3Z6_iRsDcFRH_D_3kmgGzthFXBZXGPKHWGOAjHafxZeozFiuspXa2mRqg8bx1ZZXSUnwpDbf.aZCdl4FdjyE8b8q9alN2FE2xDgGzk_6R0n6Z_ywyMemudhpREcpvq.UMJv1kqGEPMgzdFOveH4OJqJVS7p8LiJiced7eyfdTixJTNi5F0v7FSJSeDkk064tLuQtwSWOGiyxOV9fMXTKqDOxp.wcdcBf4_CytaIbjoGmdI9X99FgpfX4EDiLWTsIA8Awwqg_llTjBm0YQBUxZeneKvQVXJKruG4aqnueienumgif2j2oOXyWdn7Kb6pX20g',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c0f81aa2ea7a738';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"\\/api\\/users?__cf_chl_rt_tk=kd1fHzxJpEyFMckf359FExCGODzLio9qJci9Gr5Kdbw-1768921908-1.0.1.1-wWP.MpsTzobuX8WaVgrTZ84nQHSeRT9buSuoXmBG6i4\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:12:42.031Z",
+    "request": {
+      "method": "POST",
+      "url": "https://postman-echo.com/post",
+      "body": "{message:Hello from CLI}"
+    },
+    "result": {
+      "statusCode": 200,
+      "responseTime": 1772,
+      "body": {
+        "args": {},
+        "data": "{message:Hello from CLI}",
+        "files": {},
+        "form": {},
+        "headers": {
+          "host": "postman-echo.com",
+          "accept-encoding": "gzip, br",
+          "x-forwarded-proto": "https",
+          "user-agent": "api-cli-tool",
+          "content-type": "application/json",
+          "content-length": "24"
+        },
+        "json": null,
+        "url": "https://postman-echo.com/post"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T15:16:53.530Z",
+    "request": {
+      "method": "POST",
+      "url": "https://postman-echo.com/post",
+      "body": "{\"message\":\"Hello from CLI\"}"
+    },
+    "result": {
+      "statusCode": 200,
+      "responseTime": 777,
+      "body": {
+        "args": {},
+        "data": {
+          "message": "Hello from CLI"
+        },
+        "files": {},
+        "form": {},
+        "headers": {
+          "host": "postman-echo.com",
+          "accept-encoding": "gzip, br",
+          "x-forwarded-proto": "https",
+          "user-agent": "api-cli-tool",
+          "content-type": "application/json",
+          "content-length": "28"
+        },
+        "json": {
+          "message": "Hello from CLI"
+        },
+        "url": "https://postman-echo.com/post"
+      }
+    }
+  }
+]
